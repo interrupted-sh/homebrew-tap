@@ -4,28 +4,28 @@
 class Murk < Formula
   desc "Encrypted secrets manager for developers"
   homepage "https://murk.interrupted.sh"
-  version "0.15.4"
+  version "0.15.5"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_intel do
       url "https://github.com/interrupted-sh/murk/releases/download/v#{version}/murk-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "42bee4008d6f41e23624f110c93be76eaf39005042774b79790446a486a3d444"
+      sha256 "6530b2fa6ec43fead02db93d4354ab7eb296115158010097dd7a6050d4408036"
     end
     on_arm do
       url "https://github.com/interrupted-sh/murk/releases/download/v#{version}/murk-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "0084530a0c4e155ac87e5171d85223bde433bc7232337eaa9b3274284c28b6c9"
+      sha256 "284369e9a688a6ce36df0d78e0bc7ca9a6e7b025b463fbc43db1d6247e62092c"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/interrupted-sh/murk/releases/download/v#{version}/murk-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c306d15b6b389576caece67c980e2be25419c031345d339b938d3f483814356d"
+      sha256 "4f4aeb5a130bbc232fcb0080a04d1e4e39a56be05457a6695d40daad3fc6151c"
     end
     on_arm do
       url "https://github.com/interrupted-sh/murk/releases/download/v#{version}/murk-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d117fe5d6ef79df34cbd412fa0e96f2149655035204fd1e73ce13a497fe62df9"
+      sha256 "2ed232878212c05096849b44ab7c3d21bd509563600297dc4dcb98c530b50edc"
     end
   end
 
